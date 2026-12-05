@@ -1,6 +1,6 @@
 image:
   repository: abhaygoku/roam-app
-  tag: latest
+  tag: "4"
   pullPolicy: Always
 
 replicaCount: 1
