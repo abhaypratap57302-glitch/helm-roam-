@@ -1,0 +1,26 @@
+image:
+  repository: abhaygoku/roam-app
+  tag: latest
+  pullPolicy: Always
+
+replicaCount: 2
+
+containerPort: 8000
+
+service:
+  type: NodePort
+  port: 80
+  nodePort: 30080
+
+envSecretName: roam-env
+
+persistence:
+  size: 1Gi
+  mountPath: /data
+
+resources:
+  requests:
+    memory: "128Mi"
+    cpu: "100m"
+  limits:
+    memory: "512Mi"
